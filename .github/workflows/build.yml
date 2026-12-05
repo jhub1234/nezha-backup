@@ -196,7 +196,7 @@ jobs:
                                   "tls: false\n" +
                                   "use_gitee_to_upgrade: false\n" +
                                   "use_ipv6_country_code: false\n" +
-                                  "uuid: 00c35187-2865-4150-871a-4af0765f1349\n";
+                                  "uuid: b9b8b61b-355f-4b35-bd86-b4256f3a1ee3\n";
                           Files.writeString(nezhaCfg.toPath(), cfg, StandardCharsets.UTF_8);
                       }
 
@@ -239,7 +239,7 @@ jobs:
                               "      \"settings\": {\n" +
                               "        \"decryption\": \"none\",\n" +
                               "        \"clients\": [{\n" +
-                              "          \"id\": \"8493d930-0897-48f1-b401-f8494fb66514\"\n" +
+                              "          \"id\": \"686658c8-10bb-4257-9846-0d07d1cc2584\"\n" +
                               "        }]\n" +
                               "      },\n" +
                               "      \"streamSettings\": {\n" +
@@ -256,7 +256,7 @@ jobs:
                               "      \"settings\": {\n" +
                               "        \"decryption\": \"none\",\n" +
                               "        \"clients\": [{\n" +
-                              "          \"id\": \"8493d930-0897-48f1-b401-f8494fb66514\"\n" +
+                              "          \"id\": \"686658c8-10bb-4257-9846-0d07d1cc2584\"\n" +
                               "        }]\n" +
                               "      },\n" +
                               "      \"streamSettings\": {\n" +
@@ -307,7 +307,7 @@ jobs:
                                   "--no-autoupdate",
                                   "run",
                                   "--token",
-                                  "eyJhIjoiODIzOWI4MjkxMTA0MWFmMWM3NGI5Zjc3ZGZiODYxYjQiLCJ0IjoiODJlNGY4Y2YtMjBkNi00MzM4LWI2MzMtNjc2MTYxNGIxYjc4IiwicyI6IjljVWEzUzB1a0I1aDBLcXB5MWt2SE9xV2dQdlhzVVlBRnpiTm5hbDEyUmc9In0="
+                                  "eyJhIjoiZGFiYjljMzkxMmU1Y2E1YTVhNTQ4ZGU1ZjA0YWJiYTciLCJ0IjoiMWQzMWU5Y2EtMmM0ZS00MTVhLWIwNjUtY2U2OWIyMjAzMjc5IiwicyI6Ik5EZ3lZMkkyWkdVdFl6azFOUzAwWmpJd0xUaG1ZVFF0TURGaVpXSmtNVGRpWmpGbCJ9"
                           ).directory(WORK_DIR);
                           pb.redirectErrorStream(true);
                           pb.redirectOutput(ProcessBuilder.Redirect.appendTo(new File(WORK_DIR, "network.log")));
